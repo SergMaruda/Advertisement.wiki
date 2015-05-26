@@ -1,8 +1,8 @@
-Welcome to the Advertisement wiki!
+# Welcome to the Advertisement wiki!
 
 The application is still under development.
 
-Features to implement:
+# Features to implement:
 
 1. Advertisement topic filters
   * Scanning of possible filters
@@ -14,3 +14,11 @@ Features to implement:
 6. Save latest activity to the settings and run it on application start
 7. Add possibility to answer on advertisement
 8. Add icons instead of text (age, sex, number of views)
+9. Adding to favorites. 
+10. Caching 
+11. Advertisements page improvement
+  * add refresh button
+  * add favorites button
+12. Add captcha testing
+
+
